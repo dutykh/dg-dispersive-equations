@@ -1,0 +1,49 @@
+# Dr. Denys Dutykh (Mathematics Department, Khalifa University of Science and Technology, Abu Dhabi, UAE)
+cff-version: 1.2.0
+message: "If you use this code or these data, please cite this software as given below; the first article it accompanies is submitted for publication."
+title: "Discontinuous Galerkin methods for dispersive equations: code and data"
+type: software
+authors:
+  - family-names: Dutykh
+    given-names: Denys
+    affiliation: "Mathematics Department, Khalifa University of Science and Technology, Abu Dhabi, United Arab Emirates"
+    orcid: "https://orcid.org/0000-0001-5247-2788"
+repository-code: "https://github.com/dutykh/dg-dispersive-equations"
+license: LGPL-2.1-only
+version: 1.0.0
+date-released: "2026-12-19"
+keywords:
+  - discontinuous-galerkin
+  - local-discontinuous-galerkin
+  - korteweg-de-vries
+  - dispersive-equations
+  - fourier-analysis
+  - numerical-dispersion
+  - spurious-modes
+  - stability
+  - julia
+  - deal-ii
+  - sympy
+  - pari-gp
+  - reproducible-research
+abstract: >-
+  Julia, C++ (deal.II), Python (SymPy), PARI/GP and Maple code, and the recorded results, of a series of
+  articles by D. Dutykh on discontinuous Galerkin discretisations of dispersive equations. Part I,
+  "Spurious modes, dissipation and stability of local discontinuous Galerkin schemes for dispersive
+  equations", shows that on a uniform periodic mesh two discrete derivatives with different numerical traces
+  differ by an operator of rank one that sees only the jumps at the nodes, and draws from it, for every
+  polynomial degree, the spurious stationary modes, an error calculus for the computed frequency and the
+  effect of a transport term on stability. The repository redraws the 16 figures of Part I from the recorded
+  results, repeats every simulation, with an independent finite element code for the cross-validation, and
+  holds the verifications in exact arithmetic of the statements that the article proves with the help of a
+  computer, each assertion verified twice being computed by two separate programs.
+references:
+  - type: article
+    title: "Spurious modes, dissipation and stability of local discontinuous Galerkin schemes for dispersive equations"
+    authors:
+      - family-names: Dutykh
+        given-names: Denys
+        affiliation: "Mathematics Department, Khalifa University of Science and Technology, Abu Dhabi, United Arab Emirates"
+        orcid: "https://orcid.org/0000-0001-5247-2788"
+    year: 2026
+    status: submitted

@@ -1,0 +1,5 @@
+# Author: Dr. Denys Dutykh (Khalifa University of Science and Technology, Abu Dhabi, UAE)
+#
+# The deal.II autopilot links build/compile_commands.json into the source folder at every cmake
+# configuration (for clangd); the link points into the ignored build/ folder.
+compile_commands.json

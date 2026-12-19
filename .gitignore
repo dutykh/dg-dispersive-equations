@@ -1,0 +1,14 @@
+# Author: Dr. Denys Dutykh (Mathematics Department, Khalifa University of Science and Technology,
+# Abu Dhabi, UAE)
+#
+# Caches and builds that the computations write; the results and the figures are kept.
+__pycache__/
+*.py[cod]
+part1/codes/dealii/build/
+compile_commands.json
+*.jl.cov
+*.jl.*.cov
+*.jl.mem
+LocalPreferences.toml
+.env
+.DS_Store
